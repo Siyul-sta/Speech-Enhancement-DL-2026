@@ -1,5 +1,25 @@
 # 2026 신호 및 시스템 2차 챌린지 — Deep Learning Speech Enhancement
 
+## Research portfolio overview (English)
+
+This repository documents a course-based speech enhancement research project, from a PyTorch MaskCNN baseline to additional model experiments and automated experiment tooling.
+
+- **Research focus:** time-frequency signal modeling, supervised deep learning, model selection and reproducible evaluation.
+- **Recorded baseline:** mean PESQ-WB 1.6961 on 164 validation files (noisy input: 1.3947); SNR 13.0847 dB.
+- **Engineering:** WAV inference, checkpoint handling, evaluation scripts, GPU experiment orchestration and monitoring.
+- **Scope:** the baseline results below are historical validation measurements, not hidden-test scores. Experimental tooling is not evidence that every proposed experiment completed.
+
+### Related repositories
+
+| Repository | Role |
+| --- | --- |
+| [Speech-Noise-Reduction](https://github.com/Siyul-sta/Speech-Noise-Reduction) | Traditional digital signal processing challenge |
+| [Speech-Enhancement-DL-2026-Submission](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026-Submission) | Separate MP-SENet inference submission and its documented results |
+
+The repositories represent distinct stages and approaches; their evaluation records should be interpreted in their respective contexts.
+
+---
+
 PyTorch 기반 **3층 MaskCNN 베이스라인**으로 잡음이 섞인 음성을 복원하는 프로젝트입니다. 교수님 배포 노트북으로 학습한 모델과 2026-11-20 Validation 평가 결과를 정리했습니다.
 
 ## 데이터와 제출 규격
