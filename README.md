@@ -19,6 +19,18 @@ The goal was to improve noisy speech while maintaining the required WAV output f
 
 **Evaluation scope:** Each repository documents 164 validation files or pairs. Values are rounded to four decimal places and transcribed from the corresponding repository README. They represent separate challenge/experiment snapshots with potentially different protocols, not a controlled head-to-head benchmark. They are not hidden-test scores. The MP-SENet and TF-Locoformer submission records were not independently remeasured during the portfolio consolidation.
 
+## Final-report extension: hybrid V6 candidate (December 2026)
+
+The team also documented a hybrid TF-Locoformer + MP-SENet candidate using magnitude/phase-decoupled fusion and perceptual contrast stretching (PCS). The final course report (December 14, 2026) and packaged V6 README record:
+
+| Evaluation | Reported PESQ-WB |
+| --- | ---: |
+| Validation (164 pairs) | 3.4648 |
+| Unseen DEMAND noise | 3.2444 |
+| Unseen ESC-50 noise | 3.2175 |
+
+An earlier optimized ensemble recorded validation PESQ-WB 3.473848. The V6 candidate traded a small decrease in validation score for a selection process that considered external-noise evaluation. These are recorded internal experiments with potentially different protocols, not official hidden-test results; none was independently remeasured for this portfolio. The V6 team package, model weights and external noise datasets are not redistributed here because their distribution rights have not been verified.
+
 ## Research and engineering workflow
 
 1. Analyze noisy speech and time-frequency representations.
